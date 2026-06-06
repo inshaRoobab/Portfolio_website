@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio with AI Chatbot</title>
+    <link rel="stylesheet" href="style.css"> 
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />   
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <div class="logo">Insha's Portfolio</div>
+        <ul class="nav-links">
+            <li><a href="#pastExperience">Past Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>  
+        
+        
+</header>
+        <main>
+            <section class="first">
+                <div class="left-section">
+                <p>   
+                I'm Insha , a frontend developer in the making. Currently in my 3rd year at Chaibasa Engineering College, I spend my time turning ideas into responsive, user-friendly websites. From contributing to open source during SWOC to building full-stack projects, I'm always learning and always building.
+                
+                <a  href="https://github.com/inshaRoobab" target="_blank">GitHub Profile</a>
+                </p> 
+                
+                </div>
+                
+                <div class="right-section">
+                    <img src="bg.jpg">
+                </div>
+            </section>
+            <div class="line"></div>
+            <section class="second" id="pastExperience">
+                <h1 style="margin-top:2rem; margin-left:5rem ">Past Experience</h1>
+                <div class="box">
+                    <div class="vertical">
+                        <i class="fa-brands fa-html5" style="color: red; position: absolute;margin-top: -22px; font-size: 24px;"></i>
+                        <div class="vertical-title"> Bharat Coking Coal Limited (BCCL) </div>
+
+                        <div class="vertical-desc"> Web Development Intern </div>
+                    </div>
+                    <div class="vertical">
+                        <i class="fa-brands fa-java" style="color: brown; margin-top:-22px; position: absolute; font-size: 24px;"></i>
+                        <div class="vertical-title">Code Alpha</div> 
+
+                        <div class="vertical-desc">
+                            Java  Development Intern
+                        </div>
+                    </div>
+                    <div class="vertical">
+                        <i  class="fa-brands fa-node" style="color: navy; position:absolute; margin-top:-22px ;font-size:24px;"></i>
+
+                        <div class="vertical-title"> Social Summer of Code (SSoC)
+
+                        </div>
+
+                        <div class="vertical-desc">
+                            Engineered a fully responsive Donation Form module for the Safeheaven repository using HTML5 and structural CSS3, optimizing form completion layouts for mobile and desktop screens.
+                        </div>
+                    </div>
+                    
+
+                </div>
+                
+
+                
+
+            </section>
+            
+            <hr>
+            <section id="projects">
+                <h1 style="margin-top:2rem; margin-left:5rem">Projects!</h1>
+                <div class="project-grid">
+            <div class="project-card">
+                <h3>Simongame</h3>
+                <p>A browser-based memory game where players repeat growing colour sequences — built with vanilla JavaScript.</p>
+             <a href="https://github.com/inshaRoobab/Simongame" target="_blank">GitHub.</a>
+            </div>
+            <div class="project-card">
+            <h3>wanderlust App (clone of airbnb)</h3>
+            <p>Wanderlust is a full-stack travel accommodation booking platform inspired by Airbnb. Users can browse listings, create and manage properties, upload images, leave reviews, and explore destinations through an intuitive and responsive interface and deploy in render </p>
+             <a href="https://github.com/inshaRoobab/first_project" target="_blank">Github</a>
+            </div>
+            <div class="project-card">
+                 <p>A browser-based student grade tracker to manage and calculate student grades easily.</p>
+             <a href=" https://github.com/inshaRoobab/CODEALPHA_PROJECT_STUDENT-GRADE-TRACKERA" target="_blank">GitHub</a>
+            </div>
+        </div>
+            </section>
+            <hr>
+            <section id="skills">
+                <h1 style="margin-top:2rem; margin-left:5rem ">
+                    Skills
+                </h1>
+                <div class="project-grid">
+                    
+                    
+                        <div class="project-card">HTML</div>
+                        <div class="project-card">CSS</div>
+                        <div class="project-card">JavaScript</div>
+                        <div class="project-card">Node</div>
+                        <div class="project-card">Express</div>
+                        <div class="project-card">Mongo,SQL</div>
+                
+                    
+
+                </div>
+            </section>
+            <hr>
+            <section id="achievements">
+                <h1 style="margin-top:2rem; margin-left:5rem ">
+                    Achievements
+                </h1>
+                <div class="project-grid">
+                    
+                    
+                        <div class="project-card">
+                            <ul>
+                             <li>Contributed to open source projects during SWOC</li>
+                             <li>Built a full-stack project using Node.js and Express</li>
+                            <li>Participated in hackathons and coding competitions</li>
+                              </ul>
+                            </div>
+                </div>
+            </section>
+            <hr>
+            <section id="contact">
+                <h1 style="margin-top:2rem; margin-left:5rem ">
+                    Contacts
+                </h1>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <h2>Contact</h2>
+                            <p>Feel free to reach out for internship opportunities!</p>
+                            <a href="mailto:insharoobab786@gmail.com">email </a>
+                    </div>
+                    </div>
+            </section>
+            <hr>
+<section>
+     <!-- Floating Chat Button -->
+<div class="chat-toggle" onclick="toggleChat()">
+    💬
+</div>
+
+<!-- Chat Window -->
+<div class="chat-window" id="chatWindow">
+
+    <div class="chat-header">
+        <span>Ask about Insha ✨</span>
+        <button onclick="toggleChat()">✕</button>
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+        <div class="msg bot">
+            Hi! Ask me anything about Insha 👋
+        </div>
+    </div>
+
+    <div class="chat-input">
+        <input
+            type="text"
+            id="chatInput"
+            placeholder="Type a question..."
+            onkeydown="if(event.key==='Enter') sendMessage()"
+        >
+        <button onclick="sendMessage()">Send</button>
+    </div>
+
+</div>
+</section>
+
+
+ 
+        </main>
+
+        <footer>
+            <div class="flex">
+                <div class="fir"> Insha's Development Portfolio
+                </div>
+                <div class="sec">
+                    <ul>
+                        <li>Home</li>
+                        <li>About</li>
+                        <li>Contact</li>
+              
+        
+                    </ul>
+                </div>
+            
+            </div>
+        </footer>
+        <script>
+    function toggleChat() {
+        const win = document.getElementById("chatWindow");
+        win.style.display = win.style.display === "flex" ? "none" : "flex";
+    }
+
+    async function sendMessage() {
+        const input = document.getElementById("chatInput");
+        const messages = document.getElementById("chatMessages");
+        const userText = input.value.trim();
+        if (!userText) return;
+
+        // Show user message
+        messages.innerHTML += `<div class="msg user">${userText}</div>`;
+        input.value = "";
+        messages.scrollTop = messages.scrollHeight; 
+
+        // Show loading
+        messages.innerHTML += `<div class="msg bot" id="loading">Typing...</div>`;
+
+        try {
+            const res = await fetch("/chats", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ message: userText })
+            });
+            const data = await res.json();
+            document.getElementById("loading").remove();
+            messages.innerHTML += `<div class="msg bot">${data.reply}</div>`;
+        } catch {
+            document.getElementById("loading").innerText = "Something went wrong.";
+        }
+
+        messages.scrollTop = messages.scrollHeight;
+    }
+</script> 
+   
+    
+</body>
+</html>

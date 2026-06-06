@@ -1,0 +1,404 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins",sans-serif;
+
+}
+
+body{
+    background-color: #0f0f0f;
+    color: #f0f0f0;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 60px;
+    height:80px;
+    position: sticky;
+    top:0;
+    background-color: #0f0f0f ;
+    border-bottom: 1px solid #222;
+    
+}
+.logo {
+    font-size: 24px;
+    font-weight: 600;
+    color: #E78790;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.nav-links a {
+    color: #f0f0f0;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+.nav-links a:hover {
+    color: #E78790;
+}
+.first {
+    display: flex;
+    justify-content:space-around;
+
+}
+.left-section {
+    display: flex;
+    justify-content: space-around;
+    width:30%;
+    margin:23px 0;
+    margin:50px 0;
+    font-size: 25px;
+    
+}
+
+.left-section a{
+    display:flex;
+    flex-wrap: nowrap;
+    text-decoration: none;
+    color: #E78790;
+    margin-top: 10px;
+}
+.right-section{
+    margin: 23px 0;
+    width:60%;
+   
+    
+}
+.right-section img{
+ margin-top: 23px;
+ margin-left: 4rem; 
+ width:100%;
+ height: auto;
+}
+.second{
+    max-width: 80vw;
+    margin:auto;
+    height:80vh;
+}
+.second h1{
+    font-size: 1.6rem;
+}
+.line{
+    background-color: white;
+    width:90vw;
+    height: 2px;
+    
+    margin: 56px 56px 0;
+}
+.box{
+    background-color: white;
+    width:80vw;
+    height: 2px;
+    margin:56px 0;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.vertical{
+    height:93px;
+    width:1px;
+    background-color: white;
+    margin:0 100px;
+    
+
+}
+.vertical-title{
+    width:23px;
+    position: relative;
+    top:100px;
+    width:150px;
+}
+.vertical-desc{
+    position: relative;
+    top:130px;
+    width: 150px;
+    font-size: 9px;
+}
+
+footer{
+background-color: #E78790;
+height: 100px;
+width: 100%;
+bottom: 0;
+/* position: fixed; */
+
+}
+.flex{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 23px 122px;
+}
+.projects{
+    padding: 60px 20px;
+}
+
+.projects h2{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.project-card{
+    background: #1a1a1a;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 10px;
+    opacity: 0.5;
+}
+
+.project-card a{
+    color: #E78790;
+    text-decoration: none;
+    
+}
+.project-card:hover{
+    opacity: 1;
+     cursor:pointer;
+}
+
+.chat-toggle{
+    position: fixed;
+    display: flex;
+    bottom:25px;
+    right: 25px;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    background-color: #E78790;
+    justify-content: center;
+    align-items: center;
+    font-size: 32px;
+    cursor: pointer;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+
+    z-index: 9999;
+}
+
+.chat-window{
+    display:none;
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    width: 320px;
+    height: 420px;
+    background: white;
+    border-radius: 12px;
+    flex-direction: column;
+    z-index: 99999;
+}
+.chat-header{
+    background: #E78790 ;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+    display:flex ;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-header button{
+    border: none;
+    background: none;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* Messages Area */
+.chat-messages{
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    background: #f5f5f5;
+}
+
+/* Bot Message */
+.msg.bot{
+    background: white;
+    color: black;
+    padding: 10px 14px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    width: fit-content;
+    max-width: 80%;
+}
+
+/* User Message */
+.msg.user{
+    background:#E78790;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 12px;
+    margin-left: auto;
+    margin-bottom: 10px;
+    width: fit-content;
+    max-width: 80%;
+}
+
+/* Input Section */
+.chat-input{
+    display: flex;
+    border-top: 1px solid #ddd;
+    background: white;
+}
+
+.chat-input input{
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 12px;
+    font-size: 14px;
+}
+
+.chat-input button{
+    border: none;
+    background: #E78790;
+    color: white;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.chat-input button:hover{
+    opacity: 0.9;
+}
+
+/* Scrollbar */
+.chat-messages::-webkit-scrollbar{
+    width: 5px;
+}
+
+.chat-messages::-webkit-scrollbar-thumb{
+    background: #ccc;
+    border-radius: 10px;
+}
+
+
+
+@media (max-width: 480px){
+    .chat-window{
+        width: 90vw;
+        height: 70vh;
+        right: 5vw;
+    }
+
+    .chat-toggle{
+        width: 55px;
+        height: 55px;
+        font-size: 26px;
+    }
+}
+
+  @media screen and (max-width: 768px){
+
+    .navbar{
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .nav-links{
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .first{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .left-section{
+        width: 90%;
+        font-size: 18px;
+        margin: 20px 0;
+    }
+
+    .right-section{
+        width: 100%;
+        text-align: center;
+    }
+
+    .right-section img{
+        width: 90%;
+        margin: 0;
+        height: auto;
+    }
+
+    .line{
+        width: 95%;
+        margin: 30px auto;
+    }
+   
+
+    .second{
+        max-width: 95%;
+        height: auto;
+        margin-bottom: 50px;
+    }
+
+    .second h1{
+        margin-left: 0 !important;
+        text-align: center;
+    }
+
+    .box{
+        flex-direction: column;
+        align-items: center;
+        background: none;
+        height: auto;
+        width: 100%;
+        gap: 50px;
+    }
+
+    .vertical{
+        width: 90%;
+        height: auto;
+        background: none;
+        margin: 0;
+        text-align: center;
+        border-left: 2px solid white;
+        padding-left: 15px;
+    }
+
+    .vertical-title{
+        position: static;
+        width: auto;
+        margin-top: 10px;
+    }
+
+    .vertical-desc{
+        position: static;
+        width: auto;
+        margin-top: 10px;
+        font-size: 14px;
+        font-weight: bold;
+        line-height: 1.5;
+        
+    }
+
+    .flex{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin: 0;
+        gap: 10px;
+    }
+}
+
+
+
+
+
+   
